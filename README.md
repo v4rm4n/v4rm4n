@@ -34,9 +34,9 @@
   <tr>
     <td align="center" width="96">
       <a href="#v4rm4n-tech">
-        <img src="./img/go-original.svg" width="48" height="48" alt="Golang" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" width="48" height="48" alt="Rust" />
       </a>
-      <br>Go
+      <br>Rust
     </td>
     <td align="center" width="96"> 
       <a href="#v4rm4n-tech" >

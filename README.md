@@ -1,14 +1,11 @@
 <h1 align="left" id="v4rm4n">Adityavarman Manjunath</h1>
 
 <p align="left">
-  <!-- <a href="https://v4rm4n.notion.site/v4rm4n-313b64e231f28096bd1eecb7640aea50?source=copy_link">
-    <img src="https://img.shields.io/badge/Research-Notion-%23000000?style=flat&logo=notion&logoColor=white" alt="Technical Notes">
-  </a> -->
-<h3 align="left">Senior Software Engineer | Deception Tech | Distributed Systems</h3>
+  <h3 align="left">Senior Software Engineer | Deception Tech | Distributed Systems</h3>
 
 <p align="left">
   <img src="./img/sheepwolf.gif" width="160" align="right" style="border-radius: 50%; opacity: 0.7; margin-left: 20px;" />
-  <i>"I operate as an <b>Abstract Systems Architect</b> at the intersection of <b>Cyber Deception and Distributed Systems.</b> I design high-level temporal models and stratified architectures that define how active defense ecosystems respond to attacker behavior. By establishing strict abstraction barriers between specialized security logic and ephemeral interaction layers , I build resilient systems where TTL-driven state and high-fidelity monitoring are treated as pure data transformations  to outmaneuver adversaries."</i>
+  <i>"I operate as an <b>Abstract Systems Architect</b> at the intersection of <b>Cyber Deception and Distributed Systems.</b> I design high-level temporal models and stratified architectures that define how active defense ecosystems respond to attacker behavior. By establishing strict abstraction barriers between specialized security logic and ephemeral interaction layers, I build resilient systems where TTL-driven state and high-fidelity monitoring are treated as pure data transformations to outmaneuver adversaries."</i>
 </p>
 
 ### What I do
@@ -16,7 +13,7 @@
 - 🛡️ **Deception @ [Treacle](https://treacletech.com/):** Designing the logical wiring for the next generation of **active defense**.
 - 🧪 **Security Research:** Orchestrating attacker engagement by modeling container, network, and FS telemetry as immutable facts about events.
 - ⚙️ **Systems:** Designing resilient, distributed timelines for high-stakes environments, manipulating ordering and repetition to eliminate race conditions.
-- ⛏️ **Toolbox:** Specialized in the **BEAM (Elixir/OTP)** for industrial-grade distribution and some **Rust** for systems-level performance. Expertise in mapping abstract requirements to **RabbitMQ**, **MongoDB**, and **Docker**.
+- ⛏️ **Toolbox:** Specialized in **Go (Golang)** for high-throughput cloud-native microservices and cross-platform agents, backed by **Rust** for ultra-low-level systems performance. Expertise in mapping abstract requirements to **RabbitMQ**, **MongoDB**, and **Docker**.
 - 🏠 **Linux:** Hardcore **Archlinux** fan (because minimal systems have the fewest problematic resources).
 
 ---
@@ -26,7 +23,7 @@
 * **Active Defense Architecture:** Designing high-level Domain Rules for high-interaction honeypots and deception nets that treat attacker engagement as pure data transformations.
 * **Systems Stratification:** Breaking complex software down into stratified layers to understand the fundamental logic behind Actions, Calculations, and Data.
 * **Temporal Observability:** Designing agents that monitor attacker behavior by explicitly modeling distributed timelines, ensuring reliable state capture through strict concurrency primitives.
-* **Distributed State Orchestration:** Defining the interaction layers and abstraction barriers for cloud-native deception nodes, using **Docker** and **OTP-supervisors** over Kubernetes to manage shared resources safely at scale.
+* **Distributed State Orchestration:** Defining the interaction layers and abstraction barriers for cloud-native deception nodes, using **Go's native concurrency (Goroutines/Channels)** over Kubernetes to manage shared resources safely at scale.
 
 ### 🛠️ Favorite Tech
 
@@ -34,15 +31,15 @@
   <tr>
     <td align="center" width="96">
       <a href="#v4rm4n-tech">
-        <img src="./img/elixir_lang_logo_icon_169207.png" width="48" height="48" alt="Elixir" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="48" height="48" alt="Go" />
       </a>
-      <br>Elixir
+      <br>Go
     </td>
     <td align="center" width="96"> 
       <a href="#v4rm4n-tech" >
-        <img src="./img/254_Phoenix_Framework_logo-512.png" width="48" height="48" alt="Phoenix" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="48" height="48" alt="Kubernetes" />
       </a>
-      <br>Phoenix
+      <br>Kubernetes
     </td>
     <td align="center" width="96"> 
       <a href="#v4rm4n-tech" >
